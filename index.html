@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <title>Project Development Phase & Tooling</title>
+
+  <link rel="stylesheet" href="dist/reset.css">
+  <link rel="stylesheet" href="dist/reveal.css">
+  <link rel="stylesheet" href="dist/theme/black-contrast.css">
+  <link rel="stylesheet" href="plugin/highlight/monokai.css">
+
+  <style>
+    .intro-slide {
+      display: flex;
+      height: 100%;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .intro-left {
+      width: 55%;
+      text-align: left;
+    }
+
+    .intro-right {
+      width: 45%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .intro-right img {
+      width: 260px;
+      height: 260px;
+      background: white;
+      padding: 10px;
+      border-radius: 12px;
+    }
+
+    .social-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .social-line img {
+      width: 28px;
+      height: 28px;
+      background: black;
+    }
+
+    .muted {
+      opacity: 0.7;
+      font-size: 0.8em;
+    }
+  </style>
+</head>
+
+<body>
+<div class="reveal">
+<div class="slides">
+
+  <!-- TITLE -->
+  <section>
+    <h3>Project Development Phase</h3>
+    <p class="muted">Architecture · Databases · Storage · Frameworks</p>
+  </section>
+
+  <!-- WHO AM I -->
+  <section>
+    <h4>Who Am I</h4>
+  </section>
+
+  <section>
+    <div class="intro-slide">
+      <div class="intro-left">
+        <h4>Arjun B</h4>
+        <p>Software Engineer — <strong>Noctil</strong></p>
+        <p>B.Sc Computer Science (2020–2023)</p>
+        <p class="muted">arj.b.pub@gmail.com</p>
+        <p class="muted">arjun.b@noctil.com</p>
+
+        <p class="social-line">
+          <img src="images/instagram.png">
+          <span>@node_black</span>
+        </p>
+      </div>
+
+      <div class="intro-right">
+        <img src="images/detailsQr.png">
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section>
+    <h4>Roadmap</h4>
+    <ul>
+      <li class="fragment">Application Types</li>
+      <li class="fragment">Communication Protocols</li>
+      <li class="fragment">Databases</li>
+      <li class="fragment">File Storage</li>
+      <li class="fragment">Web Frameworks</li>
+      <li class="fragment">Language Choices</li>
+    </ul>
+  </section>
+
+  <!-- APPLICATION TYPES -->
+  <section>
+    <h4>Application Types</h4>
+    <ul>
+      <li class="fragment">Native Applications (Mobile / Desktop)</li>
+      <li class="fragment">Web Applications</li>
+      <li class="fragment">APIs & Microservices</li>
+      <li class="fragment">CLI & Automation Tools</li>
+    </ul>
+  </section>
+
+  <!-- COMMUNICATION -->
+  <section>
+    <h4>Communication</h4>
+    <ul>
+      <li class="fragment">HTTP / HTTPS (REST, GraphQL)</li>
+      <li class="fragment">WebSockets (Real-time)</li>
+      <li class="fragment">TCP / UDP (Low-level systems)</li>
+      <li class="fragment">Message Queues (Kafka, RabbitMQ)</li>
+    </ul>
+  </section>
+
+  <!-- DATABASES -->
+  <section>
+    <h4>Databases</h4>
+  </section>
+
+  <section>
+    <h4>Relational Databases (SQL)</h4>
+    <ul>
+      <li class="fragment">MySQL / PostgreSQL</li>
+      <li class="fragment">Strong consistency</li>
+      <li class="fragment">Transactions (ACID)</li>
+      <li class="fragment">Best for structured data</li>
+    </ul>
+  </section>
+
+  <section>
+    <h4>NoSQL Databases</h4>
+    <ul>
+      <li class="fragment">MongoDB (Documents)</li>
+      <li class="fragment">Redis (Cache / In-memory)</li>
+      <li class="fragment">ScyllaDB / Cassandra (Wide-column)</li>
+      <li class="fragment">High scalability</li>
+    </ul>
+  </section>
+
+  <section>
+    <h4>Analytics Databases</h4>
+    <ul>
+      <li class="fragment">ClickHouse</li>
+      <li class="fragment">OLAP workloads</li>
+      <li class="fragment">Fast aggregations</li>
+      <li class="fragment">Event & transaction analysis</li>
+    </ul>
+  </section>
+
+  <!-- FILE STORAGE -->
+  <section>
+    <h4>File Storage Systems</h4>
+  </section>
+
+  <section>
+    <h4>Local File System</h4>
+    <ul>
+      <li class="fragment">Fast access</li>
+      <li class="fragment">Simple to use</li>
+      <li class="fragment">Not scalable</li>
+      <li class="fragment">Best for development</li>
+    </ul>
+  </section>
+
+  <section>
+    <h4>Object Storage (S3)</h4>
+    <ul>
+      <li class="fragment">Amazon S3</li>
+      <li class="fragment">Highly durable</li>
+      <li class="fragment">Pay-as-you-use</li>
+      <li class="fragment">Used for backups, media, exports</li>
+    </ul>
+  </section>
+
+  <section>
+    <h4>MinIO</h4>
+    <ul>
+      <li class="fragment">Self-hosted S3 compatible</li>
+      <li class="fragment">Runs on Kubernetes / VM</li>
+      <li class="fragment">Ideal for private cloud</li>
+      <li class="fragment">Same API as AWS S3</li>
+    </ul>
+  </section>
+
+  <!-- WEB FRAMEWORKS -->
+  <section>
+    <h4>Web Application Frameworks</h4>
+  </section>
+
+  <section>
+    <h4>Backend Frameworks</h4>
+    <ul>
+      <li class="fragment">Node.js (Express, NestJS)</li>
+      <li class="fragment">Java (Spring Boot)</li>
+      <li class="fragment">Python (FastAPI, Django)</li>
+      <li class="fragment">Rust (Actix, Axum)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h4>Frontend Frameworks</h4>
+    <ul>
+      <li class="fragment">React</li>
+      <li class="fragment">Vue</li>
+      <li class="fragment">Angular</li>
+      <li class="fragment">Next.js (SSR)</li>
+    </ul>
+  </section>
+
+  <!-- LANGUAGE CHOICES -->
+  <section>
+    <h4>Language Selection</h4>
+    <ul>
+      <li class="fragment">JavaScript / TypeScript — Web</li>
+      <li class="fragment">Java — Enterprise systems</li>
+      <li class="fragment">Python — AI & Automation</li>
+      <li class="fragment">Rust / Go — High performance</li>
+    </ul>
+  </section>
+
+  <!-- FINAL -->
+  <section>
+    <h3>Final Takeaways</h3>
+    <ul>
+      <li class="fragment">Choose tools based on scale</li>
+      <li class="fragment">Databases ≠ File Storage</li>
+      <li class="fragment">Frameworks improve productivity</li>
+      <li class="fragment">Architecture evolves with growth</li>
+    </ul>
+  </section>
+
+  <section>
+    <p>Demo time</p>
+  </section>
+
+  <section>
+    <h2>Thank You</h2>
+    <p class="muted">Questions?</p>
+  </section>
+
+</div>
+</div>
+
+<script src="dist/reveal.js"></script>
+<script src="plugin/notes/notes.js"></script>
+<script src="plugin/markdown/markdown.js"></script>
+<script src="plugin/highlight/highlight.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [RevealMarkdown, RevealHighlight, RevealNotes]
+  });
+</script>
+</body>
+</html>
